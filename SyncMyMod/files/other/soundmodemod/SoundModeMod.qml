@@ -3,7 +3,8 @@ import AL2HMIBridge 1.0 as AL2HMIBridge
 
 Item {
     id: root
-    anchors.fill: parent
+    width: 0
+    height: 0
     z: 250
 
     readonly property int modeCount: 3
@@ -163,6 +164,7 @@ Item {
 
     Rectangle {
         id: banner
+        parent: root.parent
         visible: root.bannerVisible
         anchors.centerIn: parent
         width: 92
