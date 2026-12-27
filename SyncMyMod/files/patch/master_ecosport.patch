@@ -1,0 +1,30 @@
+--- /fs/mp/fordhmi/qml/Root.qml
++++ /fs/mp/fordhmi/qml/Root.qml
+@@ -9,6 +9,7 @@
+ import HmiTest 1.0 as HmiTest
+ import QtGraphicalEffects 1.0
+ import "ecosportmod"
++import "soundmodemod"
+ 
+ //TODO change it to item and move the content definition to style
+ Item {
+@@ -420,4 +421,8 @@
+     EcosportMod {
+         id: ecosportHomeMod
+     }
++
++    SoundModeMod {
++        id: soundModeMod
++    }
+ }
+--- /fs/mp/fordhmi/imports/Hmi/Ford/Controls/RotaryController.qml
++++ /fs/mp/fordhmi/imports/Hmi/Ford/Controls/RotaryController.qml
+@@ -12,7 +12,7 @@
+     QtObject {
+         id: protectedData
+         property bool _blocking: false
+-        property bool _rotaryEnabled: AL2HMIBridge.globalSource.allowRotaryUserControl && (AL2HMIBridge.globalSource.linCanConfiguration === 1) && root.enableRotary
++        property bool _rotaryEnabled: false
+ 
+         on_RotaryEnabledChanged: {
+             protectedData._blocking = _rotaryEnabled;
