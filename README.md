@@ -1,45 +1,45 @@
 # Sound Modes
 
-Mod de FMods para SYNC 3. La perilla TUNE derecha deja de sintonizar y de recorrer listas. Cada giro cambia el modo de escucha y muestra un icono de asientos en el centro de la pantalla, sin texto.
+FMods mod for SYNC 3.
 
-Giro a la derecha: Driver → Front → All seats.  
-Giro a la izquierda: el orden inverso.
+The right TUNE knob is almost useless for people who mostly use CarPlay/Android Auto. This mod gives it a new use: each turn changes the listening mode.
 
-- Driver: occupancy Driver, fade adelante, balance hacia el asiento del conductor.
-- Front: occupancy Front, fade adelante, balance al centro.
-- All seats: occupancy All Seats, fade al centro, balance al centro.
+The modes are:
 
-Al arrancar se reaplica el último modo y no aparece el icono. La radio se cambia con Buscar y presets. Las listas se mueven con el dedo. Volumen, mute y Home no cambian.
+![Driver, Front, and All seats](images/modes.png)
 
-## Requisitos
+- Driver: occupancy Driver, fade front, balance toward the driver seat.
+- Front: occupancy Front, fade front, balance center.
+- All seats: occupancy All Seats, fade center, balance center.
+
+IMPORTANT: The original function of the right TUNE knob is removed. It no longer tunes the radio or moves through lists.
+
+Each turn shows a seat icon in the center of the screen.
+
+## Requirements
 
 - SYNC 3.4.26057
-- FMods Installer y FMods Tools 3.3 o superior
-- Perilla TUNE derecha
+- FMods Installer and FMods Tools 3.3 or newer
+- Right TUNE knob
 
-Probado en Ford EcoSport 2018, pantalla 8" 800x480.
+Tested on a Ford EcoSport 2018, 8" 1280x720px screen.
 
-## Instalación
+## Installation
 
-Copia el contenido de este repo, o `Sound_Modes_v1.1.zip`, a la raíz de la USB de FMods. En el coche, con SYNC ya arrancado, conecta la USB y espera a que pida retirarla.
+Copy the contents of this repo, or `Sound_Modes_v1.1.zip`, to the root of the USB. In the car, with ignition on, after SYNC has booted, plug in the USB and wait until it asks you to remove it.
 
-`master.patch` es para un `Root.qml` de serie. `master_ecosport.patch` es para un `Root.qml` que ya tiene el hook `ecosportmod`.
+## Uninstall
 
-## Desinstalación
-
-Ejecuta `SyncMyMod/uninstall.sh` desde la USB, o restaura los `.orig` que deja el instalador.
-
-## Publicación
-
-El post y los pasos para FMods están en [PUBLISH.md](PUBLISH.md).
+Run `SyncMyMod/uninstall.sh` from the USB, or restore the `.orig` files left by the installer.
 
 ## Changelog
 
 ### 1.1 - 2026-12-27
-- Iconos de asientos, sin texto
-- Sin aviso al arrancar
-- Icono centrado
-- El balance de Driver sigue el lado del volante
+
+- Seat icons instead of text
+- No notice on boot
+- Icon centered
 
 ### 1.0 - 2026-12-27
-- Primera versión
+
+- Initial release
