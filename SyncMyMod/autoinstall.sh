@@ -31,8 +31,8 @@
 # Mod Name      : Sound Modes
 # Author        : moisesher18
 # Creation date : 2026-12-27
-# Version       : 1.2
-# Update date   : 2026-12-27
+# Version       : 1.3
+# Update date   : 2026-12-29
 
 ########################################################################################################################################################
 #                                                                     Mod Variables                                                                    #
@@ -40,7 +40,7 @@
 
 MODNAME="SOUND_MODES"        # MOD ENTRY NAME USED TO RECOGNIZE IF MOD IS ALREADY INSTALLED. NO SPECIAL CHARS ALLOWED EXCEPT _ (UNDERSCORE)
 FANCYNAME="Sound Modes"      # MOD NAME VISIBLE DURING INSTALLATION PROCESS. ALL CHARS ALLOWED BUT SOME SPECIAL CHARS MAY CAUSE ISSUES
-VERSION="1.2"                # MOD VERSION VISIBLE DURING INSTALLATION PROCESS.
+VERSION="1.3"                # MOD VERSION VISIBLE DURING INSTALLATION PROCESS.
 AUTHOR="moisesher18"         # DEVELOPER NAME VISIBLE DURING THE INSTALLATION PROCESS. ALL CHARS ALLOWED BUT SOME SPECIAL CHARS MAY CAUSE ISSUES
 
 #########################################################################################################################################################

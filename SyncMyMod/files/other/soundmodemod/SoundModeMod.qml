@@ -10,6 +10,7 @@ Item {
     readonly property int modeCount: 3
     property int modeIndex: 0
     property bool bannerVisible: false
+    property bool knobClaimed: false
     property double lastStepMs: 0
     readonly property bool leftHandDrive: AL2HMIBridge.globalSource.leftHandDriveVehicle
 
@@ -45,10 +46,21 @@ Item {
     }
 
     function claimKnob() {
+        if (root.knobClaimed)
+            return
         try {
             AL2HMIBridge.keySource.blockRotaryKeys(true)
+            root.knobClaimed = true
         } catch (e) {
             log("block fail " + e)
+        }
+    }
+
+    function onKey(keyId, keyState) {
+        if (keyId === AL2HMIBridge.KeySource.Key_TUNE_UP
+                || keyId === AL2HMIBridge.KeySource.Key_TUNE_DOWN) {
+            root.knobClaimed = false
+            root.claimKnob()
         }
     }
 
@@ -150,16 +162,10 @@ Item {
         }
     }
 
-    Timer {
-        interval: 500
-        running: true
-        repeat: true
-        onTriggered: root.claimKnob()
-    }
-
     Connections {
         target: AL2HMIBridge.keySource
         onRotaryKeyEvent: root.onRotary(keyId)
+        onKeyEvent: root.onKey(keyId, keyState)
     }
 
     Rectangle {
